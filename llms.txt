@@ -26,7 +26,10 @@ requests, telemetry, persistence, or API keys. No user question-text input or st
 Client logging and package installation are outside this runtime boundary.
 MIT covers code and structured algorithms; trademark and endorsement rights are
 not granted. Forks must be clearly unofficial. See LICENSE, TRADEMARKS.md,
-SECURITY.md and README.md. Repository: https://github.com/yixiushushu/signmirror-mcp-open
+SECURITY.md and README.md.
+Repository: https://github.com/yixiushushu/signmirror-mcp-open
+npm: https://www.npmjs.com/package/signmirror-mcp
+MCP Registry: https://registry.modelcontextprotocol.io/v0.1/servers?search=signmirror (io.github.yixiushushu/signmirror-mcp@0.1.0, active)
 
 Canonical links:
 https://signmirror.com/en

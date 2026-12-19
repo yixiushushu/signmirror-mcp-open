@@ -1,9 +1,13 @@
 # SignMirror — Tarot, Lenormand & I Ching
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue)
-![Transport: stdio](https://img.shields.io/badge/MCP-stdio-green)
+![npm: signmirror-mcp](https://img.shields.io/npm/v/signmirror-mcp)
+![MCP: stdio](https://img.shields.io/badge/MCP-stdio-green)
+![MCP Registry: active](https://img.shields.io/badge/MCP%20Registry-active-brightgreen)
 
 **Deterministic engine first, no predictions, MIT open source**
+
+Live packages: [npm `signmirror-mcp@0.1.0`](https://www.npmjs.com/package/signmirror-mcp) · [Official MCP Registry (`io.github.yixiushushu/signmirror-mcp`)](https://registry.modelcontextprotocol.io/v0.1/servers?search=signmirror) · [GitHub](https://github.com/yixiushushu/signmirror-mcp-open)
 
 A local MCP server for structural cultural exploration and self-reflection.
 Version: 0.1.0. Documentation checked: 2026-12-19.
@@ -72,7 +76,7 @@ Replace the absolute path with your built checkout:
 }
 ```
 
-Once `signmirror-mcp@0.1.0` is published on npm, you can also run it via `npx`:
+Run directly via `npx` from the published npm package:
 
 ```json
 {
@@ -116,7 +120,7 @@ and structural clash flags, without predictive interpretation.
 - [Lenormand](https://signmirror.com/en/lenormand)
 
 These links identify external references; the server does not fetch them.
-Registry metadata uses the [official MCP Registry schema](https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json) (`io.github.yixiushushu/signmirror-mcp`).
+Registry metadata is published as `io.github.yixiushushu/signmirror-mcp@0.1.0` using the [official MCP Registry schema](https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json) ([verify live listing](https://registry.modelcontextprotocol.io/v0.1/servers?search=signmirror)).
 
 ## Roadmap
 
