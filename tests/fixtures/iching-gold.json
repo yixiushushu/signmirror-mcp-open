@@ -1,0 +1,443 @@
+[
+  {
+    "values": [
+      9,
+      7,
+      6,
+      8,
+      7,
+      9
+    ],
+    "instant": "2025-05-18T15:30:00Z",
+    "expected": {
+      "baseKey": "110011",
+      "changedKey": "011010",
+      "calendar": {
+        "yearGanzhi": "乙巳",
+        "monthGanzhi": "辛巳",
+        "dayGanzhi": "戊子",
+        "hourGanzhi": "壬子",
+        "dayGan": "戊",
+        "godStartIdx": 2,
+        "xunkong": [
+          "午",
+          "未"
+        ]
+      },
+      "najia": {
+        "basePalace": {
+          "palace": "gen",
+          "palaceName": "艮宫",
+          "palaceElem": "土",
+          "stageIndex": 6,
+          "stageName": "游魂卦",
+          "shi": 4,
+          "ying": 1
+        },
+        "changedPalace": {
+          "palace": "zhen",
+          "palaceName": "震宫",
+          "palaceElem": "木",
+          "stageIndex": 5,
+          "stageName": "五世卦",
+          "shi": 5,
+          "ying": 2
+        },
+        "rows": [
+          {
+            "index": 0,
+            "posName": "初爻",
+            "god": "勾陈",
+            "kin": "父母",
+            "ganZhi": "丁巳",
+            "elem": "火",
+            "isShi": false,
+            "isYing": true,
+            "isKong": false,
+            "changedGanZhi": "辛丑",
+            "changedKin": "兄弟",
+            "changedKong": false
+          },
+          {
+            "index": 1,
+            "posName": "二爻",
+            "god": "腾蛇",
+            "kin": "官鬼",
+            "ganZhi": "丁卯",
+            "elem": "木",
+            "isShi": false,
+            "isYing": false,
+            "isKong": false,
+            "changedGanZhi": "辛亥",
+            "changedKin": "妻财",
+            "changedKong": false
+          },
+          {
+            "index": 2,
+            "posName": "三爻",
+            "god": "白虎",
+            "kin": "兄弟",
+            "ganZhi": "丁丑",
+            "elem": "土",
+            "isShi": false,
+            "isYing": false,
+            "isKong": false,
+            "changedGanZhi": "辛酉",
+            "changedKin": "子孙",
+            "changedKong": false
+          },
+          {
+            "index": 3,
+            "posName": "四爻",
+            "god": "玄武",
+            "kin": "兄弟",
+            "ganZhi": "辛未",
+            "elem": "土",
+            "isShi": true,
+            "isYing": false,
+            "isKong": true,
+            "changedGanZhi": "戊申",
+            "changedKin": "子孙",
+            "changedKong": false
+          },
+          {
+            "index": 4,
+            "posName": "五爻",
+            "god": "青龙",
+            "kin": "父母",
+            "ganZhi": "辛巳",
+            "elem": "火",
+            "isShi": false,
+            "isYing": false,
+            "isKong": false,
+            "changedGanZhi": "戊戌",
+            "changedKin": "兄弟",
+            "changedKong": false
+          },
+          {
+            "index": 5,
+            "posName": "上爻",
+            "god": "朱雀",
+            "kin": "官鬼",
+            "ganZhi": "辛卯",
+            "elem": "木",
+            "isShi": false,
+            "isYing": false,
+            "isKong": false,
+            "changedGanZhi": "戊子",
+            "changedKin": "妻财",
+            "changedKong": false
+          }
+        ],
+        "ganzhiInfo": {
+          "yearGanzhi": "乙巳",
+          "monthGanzhi": "辛巳",
+          "dayGanzhi": "戊子",
+          "hourGanzhi": "壬子",
+          "dayGan": "戊",
+          "godStartIdx": 2,
+          "xunkong": [
+            "午",
+            "未"
+          ]
+        },
+        "baseLiuChong": false,
+        "changedLiuChong": false
+      }
+    }
+  },
+  {
+    "values": [
+      7,
+      8,
+      7,
+      8,
+      7,
+      8
+    ],
+    "instant": "2026-02-03T23:00:00Z",
+    "expected": {
+      "baseKey": "101010",
+      "changedKey": "101010",
+      "calendar": {
+        "yearGanzhi": "丙午",
+        "monthGanzhi": "庚寅",
+        "dayGanzhi": "己酉",
+        "hourGanzhi": "戊辰",
+        "dayGan": "己",
+        "godStartIdx": 3,
+        "xunkong": [
+          "寅",
+          "卯"
+        ]
+      },
+      "najia": {
+        "basePalace": {
+          "palace": "kan",
+          "palaceName": "坎宫",
+          "palaceElem": "水",
+          "stageIndex": 3,
+          "stageName": "三世卦",
+          "shi": 3,
+          "ying": 6
+        },
+        "changedPalace": {
+          "palace": "kan",
+          "palaceName": "坎宫",
+          "palaceElem": "水",
+          "stageIndex": 3,
+          "stageName": "三世卦",
+          "shi": 3,
+          "ying": 6
+        },
+        "rows": [
+          {
+            "index": 0,
+            "posName": "初爻",
+            "god": "腾蛇",
+            "kin": "子孙",
+            "ganZhi": "己卯",
+            "elem": "木",
+            "isShi": false,
+            "isYing": false,
+            "isKong": true,
+            "changedGanZhi": "己卯",
+            "changedKin": "子孙",
+            "changedKong": true
+          },
+          {
+            "index": 1,
+            "posName": "二爻",
+            "god": "白虎",
+            "kin": "官鬼",
+            "ganZhi": "己丑",
+            "elem": "土",
+            "isShi": false,
+            "isYing": false,
+            "isKong": false,
+            "changedGanZhi": "己丑",
+            "changedKin": "官鬼",
+            "changedKong": false
+          },
+          {
+            "index": 2,
+            "posName": "三爻",
+            "god": "玄武",
+            "kin": "兄弟",
+            "ganZhi": "己亥",
+            "elem": "水",
+            "isShi": true,
+            "isYing": false,
+            "isKong": false,
+            "changedGanZhi": "己亥",
+            "changedKin": "兄弟",
+            "changedKong": false
+          },
+          {
+            "index": 3,
+            "posName": "四爻",
+            "god": "青龙",
+            "kin": "父母",
+            "ganZhi": "戊申",
+            "elem": "金",
+            "isShi": false,
+            "isYing": false,
+            "isKong": false,
+            "changedGanZhi": "戊申",
+            "changedKin": "父母",
+            "changedKong": false
+          },
+          {
+            "index": 4,
+            "posName": "五爻",
+            "god": "朱雀",
+            "kin": "官鬼",
+            "ganZhi": "戊戌",
+            "elem": "土",
+            "isShi": false,
+            "isYing": false,
+            "isKong": false,
+            "changedGanZhi": "戊戌",
+            "changedKin": "官鬼",
+            "changedKong": false
+          },
+          {
+            "index": 5,
+            "posName": "上爻",
+            "god": "勾陈",
+            "kin": "兄弟",
+            "ganZhi": "戊子",
+            "elem": "水",
+            "isShi": false,
+            "isYing": true,
+            "isKong": false,
+            "changedGanZhi": "戊子",
+            "changedKin": "兄弟",
+            "changedKong": false
+          }
+        ],
+        "ganzhiInfo": {
+          "yearGanzhi": "丙午",
+          "monthGanzhi": "庚寅",
+          "dayGanzhi": "己酉",
+          "hourGanzhi": "戊辰",
+          "dayGan": "己",
+          "godStartIdx": 3,
+          "xunkong": [
+            "寅",
+            "卯"
+          ]
+        },
+        "baseLiuChong": false,
+        "changedLiuChong": false
+      }
+    }
+  },
+  {
+    "values": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "instant": "2026-01-01T00:00:00Z",
+    "expected": {
+      "baseKey": "000000",
+      "changedKey": "111111",
+      "calendar": {
+        "yearGanzhi": "乙巳",
+        "monthGanzhi": "戊子",
+        "dayGanzhi": "乙亥",
+        "hourGanzhi": "庚辰",
+        "dayGan": "乙",
+        "godStartIdx": 0,
+        "xunkong": [
+          "申",
+          "酉"
+        ]
+      },
+      "najia": {
+        "basePalace": {
+          "palace": "kun",
+          "palaceName": "坤宫",
+          "palaceElem": "土",
+          "stageIndex": 0,
+          "stageName": "本宫卦（八纯）",
+          "shi": 6,
+          "ying": 3
+        },
+        "changedPalace": {
+          "palace": "qian",
+          "palaceName": "乾宫",
+          "palaceElem": "金",
+          "stageIndex": 0,
+          "stageName": "本宫卦（八纯）",
+          "shi": 6,
+          "ying": 3
+        },
+        "rows": [
+          {
+            "index": 0,
+            "posName": "初爻",
+            "god": "青龙",
+            "kin": "兄弟",
+            "ganZhi": "乙未",
+            "elem": "土",
+            "isShi": false,
+            "isYing": false,
+            "isKong": false,
+            "changedGanZhi": "甲子",
+            "changedKin": "妻财",
+            "changedKong": false
+          },
+          {
+            "index": 1,
+            "posName": "二爻",
+            "god": "朱雀",
+            "kin": "父母",
+            "ganZhi": "乙巳",
+            "elem": "火",
+            "isShi": false,
+            "isYing": false,
+            "isKong": false,
+            "changedGanZhi": "甲寅",
+            "changedKin": "官鬼",
+            "changedKong": false
+          },
+          {
+            "index": 2,
+            "posName": "三爻",
+            "god": "勾陈",
+            "kin": "官鬼",
+            "ganZhi": "乙卯",
+            "elem": "木",
+            "isShi": false,
+            "isYing": true,
+            "isKong": false,
+            "changedGanZhi": "甲辰",
+            "changedKin": "兄弟",
+            "changedKong": false
+          },
+          {
+            "index": 3,
+            "posName": "四爻",
+            "god": "腾蛇",
+            "kin": "兄弟",
+            "ganZhi": "癸丑",
+            "elem": "土",
+            "isShi": false,
+            "isYing": false,
+            "isKong": false,
+            "changedGanZhi": "壬午",
+            "changedKin": "父母",
+            "changedKong": false
+          },
+          {
+            "index": 4,
+            "posName": "五爻",
+            "god": "白虎",
+            "kin": "妻财",
+            "ganZhi": "癸亥",
+            "elem": "水",
+            "isShi": false,
+            "isYing": false,
+            "isKong": false,
+            "changedGanZhi": "壬申",
+            "changedKin": "子孙",
+            "changedKong": true
+          },
+          {
+            "index": 5,
+            "posName": "上爻",
+            "god": "玄武",
+            "kin": "子孙",
+            "ganZhi": "癸酉",
+            "elem": "金",
+            "isShi": true,
+            "isYing": false,
+            "isKong": true,
+            "changedGanZhi": "壬戌",
+            "changedKin": "兄弟",
+            "changedKong": false
+          }
+        ],
+        "ganzhiInfo": {
+          "yearGanzhi": "乙巳",
+          "monthGanzhi": "戊子",
+          "dayGanzhi": "乙亥",
+          "hourGanzhi": "庚辰",
+          "dayGan": "乙",
+          "godStartIdx": 0,
+          "xunkong": [
+            "申",
+            "酉"
+          ]
+        },
+        "baseLiuChong": true,
+        "changedLiuChong": true
+      }
+    }
+  }
+]
