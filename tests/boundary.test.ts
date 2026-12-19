@@ -1,0 +1,7 @@
+// @vitest-environment node
+import { readdirSync,readFileSync } from 'node:fs';
+import { expect,test } from 'vitest';
+import { HEXAGRAMS } from '../src/data/hexagrams.js';
+const walk=(dir:URL):URL[]=>readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(new URL(e.name+'/',dir)):[new URL(e.name,dir)]);
+test('source and fixtures contain no forbidden strings or runtime networking',()=>{const forbidden=['quxiang','master-prompt','prompt-sift','supabase','waffo','sk-','SUPABASE_SERVICE_ROLE_KEY','OPENAI_API_KEY','ADMIN_EMAILS','original index.html','original lenormand.js','work-order']; for(const file of [...walk(new URL('../src/',import.meta.url)),...walk(new URL('./fixtures/',import.meta.url))]){const text=readFileSync(file,'utf8').toLowerCase();for(const word of forbidden)expect(text,`${file}: ${word}`).not.toContain(word.toLowerCase()); for(const pattern of [/\bfetch\s*\(/i,/node:https?/i,/undici/i,/axios/i,/ioredis/i])expect(text,`${file}: ${pattern}`).not.toMatch(pattern);}});
+test('data exposes only the approved hexagram fields and no interpretation content',()=>{for(const h of HEXAGRAMS)expect(Object.keys(h).sort()).toEqual(['id','key','symbol','pinyin','name','nameZh'].sort()); const h=readFileSync(new URL('../src/data/hexagrams.ts',import.meta.url),'utf8');expect(h).not.toMatch(/summary|judgmentGist|imageSymbolism/); const l=readFileSync(new URL('../src/data/lenormand.ts',import.meta.url),'utf8');expect(l).not.toMatch(/meaning|reflectionQuestion|keywords|\/cards\//);});

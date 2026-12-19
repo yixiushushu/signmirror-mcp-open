@@ -1,0 +1,13 @@
+// @vitest-environment node
+import { readFileSync } from 'node:fs';
+import { expect, test } from 'vitest';
+import { assembleHexagram, castIChing, replayIChingFromSeed, ganzhiAt } from '../src/core/iching.js';
+import { createEntropyTrace } from '../src/core/rng.js';
+import { HEXAGRAMS_BY_KEY } from '../src/data/hexagrams.js';
+const gold=JSON.parse(readFileSync(new URL('./fixtures/iching-gold.json',import.meta.url),'utf8'));
+const date=new Date('2026-01-01T00:00:00Z');
+test('all three original golden vectors',()=>{expect(gold).toHaveLength(3); for(const g of gold){const r=assembleHexagram(g.values,new Date(g.instant)); expect(r.baseKey).toBe(g.expected.baseKey); expect(r.changedKey).toBe(g.expected.changedKey); expect(r.movingPositions).toEqual(g.values.flatMap((v:number,i:number)=>v===6||v===9?[i+1]:[])); expect(r.najia!.basePalace).toMatchObject(g.expected.najia.basePalace); expect(r.najia!.changedPalace).toMatchObject(g.expected.najia.changedPalace); for(const k of ['rows','ganzhiInfo','baseLiuChong','changedLiuChong'] as const) expect(r.najia![k]).toEqual(g.expected.najia[k]); }});
+test('all 64 keys, Shi/Ying and canonical URLs',()=>{for(let i=0;i<64;i++){const key=i.toString(2).padStart(6,'0'); expect(HEXAGRAMS_BY_KEY.has(key)).toBe(true); const r=assembleHexagram([...key].map(b=>b==='1'?7:8),date); expect(r.baseKey).toBe(key); expect(r.najia!.rows.filter(r=>r.isShi)).toHaveLength(1); expect(r.najia!.rows.filter(r=>r.isYing)).toHaveLength(1); for(const h of [r.baseHexagram,r.changedHexagram]) expect(h.url).toBe(`https://signmirror.com/en/i-ching/hexagram-${h.id}-${h.pinyin}`);}});
+test('optional Najia and complete casting replay',()=>{expect(assembleHexagram([7,7,7,8,8,8],date,{includeNajia:false}).najia).toBeUndefined(); const t=createEntropyTrace(); const r=castIChing(date,t.entropy); expect(replayIChingFromSeed(t.seed(),date)).toEqual(r);});
+test('UTC+8 year boundary independent of host timezone',()=>{const old=process.env.TZ; try { const results=[]; for(const tz of ['UTC','America/Los_Angeles','Asia/Tokyo']){process.env.TZ=tz; const a=ganzhiAt(new Date('2025-12-31T20:00:00Z')),b=ganzhiAt(new Date('2026-01-01T00:30:00Z')); const {hourGanzhi:ah,...ad}=a,{hourGanzhi:bh,...bd}=b; expect(ad).toEqual(bd); results.push([a,b]);} expect(results[1]).toEqual(results[0]); expect(results[2]).toEqual(results[0]); }finally{if(old===undefined)delete process.env.TZ;else process.env.TZ=old;}});
+test('invalid values and dates',()=>{for(const v of [[7,8], [7,7,7,7,7,5], [7,7,7,7,7,NaN]])expect(()=>assembleHexagram(v,date)).toThrow(RangeError); expect(()=>assembleHexagram([7,7,7,7,7,7],new Date(NaN))).toThrow(RangeError);});
