@@ -1,0 +1,35 @@
+# SignMirror — Tarot, Lenormand & I Ching
+
+Verification date: 2026-12-19
+Deterministic engine first, no predictions, MIT open source
+
+Local stdio MCP server, v0.1.0. Three-coin I Ching, 64 hexagrams and Najia
+with UTC+8 date boundaries; 36-card Lenormand spreads and ordered pair structure.
+Tarot 78-card structure is planned for v0.2, not included in v0.1.
+
+Tools:
+- iching_cast: random three-coin casting, optional Najia, entropy proof.
+- iching_calculate: calculate structure from six supplied line values.
+- lenormand_draw: draw a spread with optional entropy proof.
+- lenormand_pair: inspect ordered topic/modifier card roles.
+- verify_seed: check SHA-256 and optionally replay recorded entropy words.
+- list_signmirror_catalog: list hexagrams, cards and spreads.
+
+Web Crypto supplies random words; bounded integers use rejection sampling.
+The hex seed records consumed words, not a preselected fairness commitment.
+SHA-256 hashes the UTF-8 seed string: integrity requires a trusted reference hash.
+Replay requires the same parameters and, for date-dependent I Ching data, time.
+Neither seed nor hash provides third-party fairness certification or prevents redraws.
+
+Zero commercial assets, proprietary interpretations, predictions, runtime network
+requests, telemetry, persistence, or API keys. No user question-text input or storage.
+Client logging and package installation are outside this runtime boundary.
+MIT covers code and structured algorithms; trademark and endorsement rights are
+not granted. Forks must be clearly unofficial. See LICENSE, TRADEMARKS.md,
+SECURITY.md and README.md. Repository: https://github.com/yixiushushu/signmirror-mcp-open
+
+Canonical links:
+https://signmirror.com/en
+https://signmirror.com/en/i-ching
+https://signmirror.com/en/lenormand/combinations/rider
+https://signmirror.com/en/lenormand

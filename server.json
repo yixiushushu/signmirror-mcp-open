@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.yixiushushu/signmirror-mcp",
+  "title": "SignMirror — Tarot, Lenormand & I Ching",
+  "description": "Deterministic, zero-telemetry MIT MCP server for I Ching (3-coin & Najia) and Lenormand (36-card spreads & pair structure). No predictions, no API keys.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/yixiushushu/signmirror-mcp-open",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "signmirror-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
